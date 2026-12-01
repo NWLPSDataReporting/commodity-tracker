@@ -1,8 +1,14 @@
 Commodity,Date,Price
-Brent Crude Oil,2026-11-30,90.6806
-Polypropylene,2026-11-30,8813.0
-Polyethylene,2026-11-30,8270.0
-Nickel,2026-11-30,15847.5
-Copper,2026-11-30,5.5545
-Natural Gas,2026-11-30,3.4308
-Freight,2026-11-30,3569.5376
+Brent Crude Oil,2026-12-01,90.4784
+Synthetic Rubber,2026-12-01,15358.33
+Natural Rubber,2026-12-01,244.0
+Polypropylene,2026-12-01,9116.0
+Polyethylene,2026-12-01,8680.0
+Kraft Pulp,2026-12-01,4710.0
+Cotton,2026-12-01,84.71
+Nickel,2026-12-01,15760.0
+Aluminium,2026-12-01,2806.1001
+Copper,2026-12-01,5.4797
+Natural Gas,2026-12-01,3.4081
+Electricity,2026-11-30,196.33
+Freight,2026-12-01,3569.5376
