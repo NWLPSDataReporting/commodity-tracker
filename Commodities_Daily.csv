@@ -1,8 +1,12 @@
 Commodity,Date,Price
-Synthetic Rubber,2026-12-25,16775.0
-Polypropylene,2026-12-25,8620.0
-Polyethylene,2026-12-25,8228.0
-Kraft Pulp,2026-12-25,4542.0
-Cotton,2026-12-25,88.285
-Nickel,2026-12-25,14880.0
-Freight,2026-12-25,3881.197
+Brent Crude Oil,2026-12-29,90.1651
+Synthetic Rubber,2026-12-28,17666.67
+Natural Rubber,2026-12-28,262.0
+Polypropylene,2026-12-29,8694.0
+Polyethylene,2026-12-29,8271.0
+Kraft Pulp,2026-12-28,4538.0
+Cotton,2026-12-29,84.01
+Nickel,2026-12-29,14757.63
+Copper,2026-12-29,5.4309
+Natural Gas,2026-12-29,2.7689
+Freight,2026-12-29,3881.197
